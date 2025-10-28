@@ -1,0 +1,14 @@
+[project]
+name = "iad-sft"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "pillow>=10.0.0",
+    "requests>=2.31.0",
+    "rich>=13.0.0",
+    "tenacity>=8.2.0",
+    "tomli>=2.0.0 ; python_full_version < '3.11'",
+]

@@ -1,0 +1,28 @@
+# SFT Data Generation Configuration
+
+# API endpoint URL (optional)
+# Default: OpenAI official endpoint
+# You can change this to use proxy or other compatible services
+api_url = "http://10.19.178.84:9092/v1/chat/completions"
+# OpenAI API key (REQUIRED)
+api_key = "sk-123"
+# OpenAI model to use
+# Options: "gpt-4o", "gpt-4-turbo", "gpt-4o-mini"
+model = "Qwen/Qwen2.5-VL-7B-Instruct"
+
+# Dataset root directory (where image files are located)
+# Images in mvtec.jsonl should be relative to this path
+dataset_root = "/data1/dataset/MVTec"
+
+# Input JSONL file
+input = "rl-data/data/mvtec.jsonl"
+
+# Output JSONL file (ShareGPT format)
+output = "data/mvtec_sft.jsonl"
+
+# Limit number of items to process (optional, for testing)
+# Set to null or remove to process all items
+limit = 10
+
+# Resume from existing output file if it exists
+resume = true
